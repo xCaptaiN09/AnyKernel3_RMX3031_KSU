@@ -4,7 +4,7 @@
 ### AnyKernel setup
 # global properties
 properties() { '
-kernel.string=KernelSU Kernel for Realme X7 Max (RMX3031)
+kernel.string=KernelSU v0.9.5 Legacy RMX3031 Enforcing v22_FullHybrid_Liwhy by xCaptaiN09 @ xda
 do.devicecheck=1
 do.modules=0
 do.systemless=1
